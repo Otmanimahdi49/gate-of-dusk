@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://bjenw0tw7dn04"]
+
+[ext_resource type="Script" uid="uid://bwr183efb3ott" path="res://character_body_2d.gd" id="1_wtcfe"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pd8ha"]
+size = Vector2(1181, 79)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vxt3j"]
+size = Vector2(57, 98.5)
+
+[node name="Node2D" type="Node2D" unique_id=1033684415]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=2054538616]
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D" unique_id=774171717]
+offset_left = -58.0
+offset_top = 549.0
+offset_right = 1224.0
+offset_bottom = 644.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1570062162]
+position = Vector2(576, 611.5)
+shape = SubResource("RectangleShape2D_pd8ha")
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=50569859]
+script = ExtResource("1_wtcfe")
+
+[node name="ColorRect" type="ColorRect" parent="CharacterBody2D" unique_id=392176878]
+offset_left = 94.0
+offset_top = 362.0
+offset_right = 150.0
+offset_bottom = 457.0
+color = Color(0, 1, 1, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1272422997]
+position = Vector2(120.5, 409.75)
+shape = SubResource("RectangleShape2D_vxt3j")
