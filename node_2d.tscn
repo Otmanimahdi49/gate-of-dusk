@@ -6,7 +6,7 @@
 size = Vector2(1181, 79)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vxt3j"]
-size = Vector2(57, 98.5)
+size = Vector2(35, 54)
 
 [node name="Node2D" type="Node2D" unique_id=1033684415]
 
@@ -27,11 +27,11 @@ script = ExtResource("1_wtcfe")
 
 [node name="ColorRect" type="ColorRect" parent="CharacterBody2D" unique_id=392176878]
 offset_left = 94.0
-offset_top = 362.0
-offset_right = 150.0
+offset_top = 407.0
+offset_right = 127.0
 offset_bottom = 457.0
 color = Color(0, 1, 1, 1)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1272422997]
-position = Vector2(120.5, 409.75)
+position = Vector2(109.5, 432)
 shape = SubResource("RectangleShape2D_vxt3j")
