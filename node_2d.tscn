@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bjenw0tw7dn04"]
 
 [ext_resource type="Script" uid="uid://bwr183efb3ott" path="res://character_body_2d.gd" id="1_wtcfe"]
+[ext_resource type="Texture2D" uid="uid://dsoser0dv0hf8" path="res://Buton.jpg" id="2_0e48y"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_pd8ha"]
 size = Vector2(1181, 79)
@@ -26,12 +27,34 @@ shape = SubResource("RectangleShape2D_pd8ha")
 script = ExtResource("1_wtcfe")
 
 [node name="ColorRect" type="ColorRect" parent="CharacterBody2D" unique_id=392176878]
-offset_left = 94.0
-offset_top = 407.0
-offset_right = 127.0
-offset_bottom = 457.0
+offset_left = 132.0
+offset_top = 496.0
+offset_right = 165.0
+offset_bottom = 548.0
 color = Color(0, 1, 1, 1)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1272422997]
-position = Vector2(109.5, 432)
+position = Vector2(148, 522)
 shape = SubResource("RectangleShape2D_vxt3j")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=811155670]
+
+[node name="TouchScreenButton" type="TouchScreenButton" parent="CanvasLayer" unique_id=1870640846]
+position = Vector2(98.000015, 633)
+rotation = -3.1443686
+scale = Vector2(0.25461605, 0.23460224)
+texture_normal = ExtResource("2_0e48y")
+action = "ui_left"
+
+[node name="TouchScreenButton2" type="TouchScreenButton" parent="CanvasLayer" unique_id=1491582663]
+position = Vector2(191.99998, 548.00006)
+scale = Vector2(0.24722224, 0.23611103)
+texture_normal = ExtResource("2_0e48y")
+action = "ui_right"
+
+[node name="TouchScreenButton3" type="TouchScreenButton" parent="CanvasLayer" unique_id=2109811270]
+position = Vector2(973, 636.00006)
+rotation = -1.5737412
+scale = Vector2(0.24965684, 0.25788817)
+texture_normal = ExtResource("2_0e48y")
+action = "ui_accept"
