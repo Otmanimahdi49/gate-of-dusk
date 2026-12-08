@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://bjenw0tw7dn04"]
 
-[ext_resource type="Script" uid="uid://bwr183efb3ott" path="res://character_body_2d.gd" id="1_wtcfe"]
+[ext_resource type="Script" uid="uid://bwr183efb3ott" path="res://scenes/systems/character_body_2d.gd" id="1_wtcfe"]
 [ext_resource type="Texture2D" uid="uid://dsoser0dv0hf8" path="res://Buton.jpg" id="2_0e48y"]
+[ext_resource type="PackedScene" uid="uid://ggoa1xqm4v3l" path="res://scenes/systems/coin.tscn" id="3_epypp"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_pd8ha"]
 size = Vector2(1181, 79)
@@ -58,3 +59,6 @@ rotation = -1.5737412
 scale = Vector2(0.24965684, 0.25788817)
 texture_normal = ExtResource("2_0e48y")
 action = "ui_accept"
+
+[node name="Coin" parent="." unique_id=55997776 instance=ExtResource("3_epypp")]
+position = Vector2(0, 0)
